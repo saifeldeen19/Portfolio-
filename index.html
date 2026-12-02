@@ -3,13 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Saif Eldeen Sameh | Full-Stack Business Systems & Web Developer</title>
-    <meta name="description" content="Saif Eldeen Sameh - Custom Business Management Systems, POS, Mobile Shop ERP, and Medical Clinic Platforms.">
+    <title>Saif Eldeen Sameh | Web Developer</title>
+    <meta name="description" content="Saif Eldeen Sameh - Web Developer specializing in Custom Business Management Systems, POS, Mobile Shop ERP, and Medical Clinic Platforms.">
+    <meta property="og:title" content="Saif Eldeen Sameh | Web Developer">
+    <meta property="og:description" content="Custom Business Management Systems, POS, Mobile Shop ERP, and Medical Clinic Platforms.">
+    <meta property="og:type" content="website">
 
-    <!-- Google Fonts: Space Grotesk, Plus Jakarta Sans & Cairo for Arabic -->
+    <!-- Google Fonts: Inter & Cairo for Arabic -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -18,24 +21,24 @@
             theme: {
                 extend: {
                     fontFamily: {
-                        display: ['Space Grotesk', 'Cairo', 'sans-serif'],
-                        sans: ['Plus Jakarta Sans', 'Cairo', 'sans-serif'],
+                        display: ['Inter', 'Cairo', 'sans-serif'],
+                        sans: ['Inter', 'Cairo', 'sans-serif'],
                         arabic: ['Cairo', 'sans-serif'],
                     },
                     colors: {
                         navy: {
                             950: '#04070e',
                             900: '#060b14',
-                            800: '#0c1526',
+                            800: '#0b1220',
                             700: '#13203b',
                         },
                         teal: {
-                            glow: '#00e5c3',
+                            glow: '#14b8a6',
                             400: '#2dd4bf',
                             500: '#14b8a6',
                         },
                         cyan: {
-                            glow: '#0ea5e9',
+                            glow: '#2dd4bf',
                         }
                     }
                 }
@@ -59,15 +62,15 @@
         .spotlight-overlay {
             background: radial-gradient(
                 650px circle at var(--mouse-x) var(--mouse-y),
-                rgba(0, 229, 195, 0.08),
-                rgba(14, 165, 233, 0.03) 40%,
+                rgba(45, 212, 191, 0.08),
+                rgba(20, 184, 166, 0.03) 40%,
                 transparent 80%
             );
         }
 
         /* Glassmorphism Cards & 3D Tilt Base */
         .glass-panel {
-            background: rgba(12, 21, 38, 0.65);
+            background: rgba(11, 18, 32, 0.72);
             backdrop-filter: blur(16px);
             -webkit-backdrop-filter: blur(16px);
             border: 1px solid rgba(255, 255, 255, 0.08);
@@ -75,8 +78,8 @@
         }
 
         .glass-panel:hover {
-            border-color: rgba(0, 229, 195, 0.45);
-            box-shadow: 0 20px 50px -15px rgba(0, 229, 195, 0.16);
+            border-color: rgba(45, 212, 191, 0.45);
+            box-shadow: 0 20px 50px -15px rgba(45, 212, 191, 0.16);
         }
 
         .tilt-card {
@@ -86,7 +89,7 @@
 
         /* Gradient Text */
         .gradient-text {
-            background: linear-gradient(135deg, #00e5c3 0%, #38bdf8 55%, #818cf8 100%);
+            background: linear-gradient(135deg, #2dd4bf 0%, #14b8a6 55%, #38bdf8 100%);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
         }
@@ -94,7 +97,7 @@
         /* Typing Cursor Animation */
         .typing-cursor::after {
             content: '|';
-            color: #00e5c3;
+            color: #2dd4bf;
             animation: blink 0.85s infinite;
             margin-inline-start: 3px;
         }
@@ -128,11 +131,11 @@
             border-radius: 999px;
         }
         ::-webkit-scrollbar-thumb:hover {
-            background: #00e5c3;
+            background: #2dd4bf;
         }
     </style>
 </head>
-<body class="font-sans antialiased selection:bg-teal-glow selection:text-navy-950">
+<body class="font-sans antialiased selection:bg-teal-400 selection:text-navy-950">
 
     <!-- Interactive Background Particle Network Canvas -->
     <canvas id="particle-canvas" class="fixed inset-0 w-full h-full pointer-events-none -z-20 opacity-60"></canvas>
@@ -141,18 +144,18 @@
     <div class="spotlight-overlay fixed inset-0 pointer-events-none -z-10"></div>
 
     <!-- ==================== 1. STICKY NAVBAR ==================== -->
-    <header class="sticky top-0 z-50 bg-navy-900/80 backdrop-blur-xl border-b border-white/5">
+    <header class="sticky top-0 z-50 bg-navy-900/85 backdrop-blur-xl border-b border-white/5">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
             <!-- Brand Logo & English Name -->
             <a href="#top" class="flex items-center gap-3 group shrink-0">
-                <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-teal-glow to-cyan-glow flex items-center justify-center text-navy-950 font-display font-bold text-xl shadow-lg shadow-teal-glow/20 group-hover:rotate-6 transition-transform">
+                <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-teal-400 to-teal-500 flex items-center justify-center text-navy-950 font-display font-extrabold text-xl shadow-lg shadow-teal-400/20 group-hover:rotate-6 transition-transform">
                     S.
                 </div>
                 <div class="text-left" dir="ltr">
                     <span class="block font-display font-bold text-base sm:text-lg text-white tracking-tight leading-none">
                         Saif Eldeen Sameh
                     </span>
-                    <span class="block text-[11px] text-teal-glow font-medium tracking-wider uppercase mt-1">
+                    <span class="block text-[11px] text-teal-400 font-semibold tracking-wider uppercase mt-1">
                         Web Developer
                     </span>
                 </div>
@@ -160,9 +163,9 @@
 
             <!-- Desktop Navigation -->
             <nav class="hidden md:flex items-center gap-7 text-sm font-semibold text-slate-300">
-                <a href="#projects" class="hover:text-teal-glow transition-colors" data-i18n="nav_projects">Live Systems</a>
-                <a href="#capabilities" class="hover:text-teal-glow transition-colors" data-i18n="nav_why">Why Custom ERP</a>
-                <a href="#configurator" class="hover:text-teal-glow transition-colors" data-i18n="nav_quote">Build Your Quote</a>
+                <a href="#projects" class="hover:text-teal-400 transition-colors" data-i18n="nav_projects">Live Systems</a>
+                <a href="#capabilities" class="hover:text-teal-400 transition-colors" data-i18n="nav_why">Why Custom Systems?</a>
+                <a href="#configurator" class="hover:text-teal-400 transition-colors" data-i18n="nav_quote">Build Your Quote</a>
             </nav>
 
             <!-- Actions: Language Switcher + WhatsApp CTA -->
@@ -171,7 +174,7 @@
                 <button id="lang-toggle" 
                         class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-xs font-bold text-slate-200 flex items-center gap-1.5 transition-all cursor-pointer"
                         title="Switch Language / تغيير اللغة">
-                    <svg class="w-4 h-4 text-teal-glow" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <svg class="w-4 h-4 text-teal-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                         <path stroke-linecap="round" stroke-linejoin="round" d="M3 5h12M9 3v2m1.048 9.5A18.022 18.022 0 016.412 9m6.088 9h7M11 21l5-10 5 10M12.751 5C11.783 10.77 8.07 15.61 3 18.129"/>
                     </svg>
                     <span id="lang-label">عربي</span>
@@ -180,7 +183,7 @@
                 <!-- WhatsApp Button -->
                 <a href="https://wa.me/201204558573?text=Hello%20Saif%2C%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20inquire%20about%20a%20business%20management%20system." 
                    target="_blank" rel="noopener noreferrer"
-                   class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-gradient-to-r from-teal-glow to-cyan-glow hover:opacity-95 text-navy-950 font-bold text-xs sm:text-sm shadow-lg shadow-teal-glow/20 transition-all transform hover:-translate-y-0.5">
+                   class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-gradient-to-r from-teal-400 to-teal-500 hover:opacity-95 text-navy-950 font-bold text-xs sm:text-sm shadow-lg shadow-teal-400/20 transition-all transform hover:-translate-y-0.5">
                     <svg class="w-4 h-4 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
                     <span class="hidden sm:inline" data-i18n="nav_cta">WhatsApp</span>
                 </a>
@@ -194,22 +197,22 @@
             <div class="max-w-7xl mx-auto">
                 <div class="max-w-4xl mx-auto text-center">
                     <!-- Availability Pill -->
-                    <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-teal-glow/10 border border-teal-glow/30 text-teal-glow text-xs sm:text-sm font-semibold mb-7" dir="ltr">
+                    <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-teal-400/10 border border-teal-400/30 text-teal-400 text-xs sm:text-sm font-semibold mb-7" dir="ltr">
                         <span class="relative flex h-2.5 w-2.5">
-                            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-teal-glow opacity-75"></span>
-                            <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-teal-glow"></span>
+                            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-teal-400 opacity-75"></span>
+                            <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-teal-400"></span>
                         </span>
-                        <span>Available for Custom Business Systems & Web Apps</span>
+                        <span>Available for Custom Business Systems &amp; Web Apps</span>
                     </div>
 
                     <!-- Prominent English Name & Headline -->
-                    <h1 class="font-display font-bold text-4xl sm:text-6xl lg:text-7xl text-white tracking-tight leading-[1.1] mb-3" dir="ltr">
+                    <h1 class="font-display font-extrabold text-4xl sm:text-6xl lg:text-7xl text-white tracking-tight leading-[1.1] mb-3" dir="ltr">
                         Saif Eldeen Sameh
                     </h1>
 
                     <h2 class="font-display font-bold text-2xl sm:text-3xl lg:text-4xl text-slate-200 leading-snug mb-5" dir="ltr">
                         Web Developer
-                        <span class="block mt-1.5 text-lg sm:text-2xl gradient-text typing-cursor" id="dynamic-role">Custom Business Systems</span>
+                        <span class="block mt-2 text-lg sm:text-2xl gradient-text typing-cursor" id="dynamic-role">POS &amp; Retail ERP Systems</span>
                     </h2>
 
                     <!-- Subtitle (Adapts to EN/AR) -->
@@ -220,7 +223,7 @@
                     <!-- Primary Hero CTAs -->
                     <div class="flex flex-col sm:flex-row items-center justify-center gap-4 mb-16">
                         <a href="#projects" 
-                           class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-8 py-4 rounded-2xl bg-gradient-to-r from-teal-glow to-cyan-glow hover:shadow-xl hover:shadow-teal-glow/25 text-navy-950 font-extrabold text-base transition-all transform hover:-translate-y-0.5">
+                           class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-8 py-4 rounded-2xl bg-gradient-to-r from-teal-400 to-teal-500 hover:shadow-xl hover:shadow-teal-400/25 text-navy-950 font-extrabold text-base transition-all transform hover:-translate-y-0.5">
                             <span data-i18n="hero_btn_explore">Explore Live Systems</span>
                             <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" d="M19 14l-7 7m0 0l-7-7m7 7V3"/>
@@ -230,31 +233,31 @@
                         <a href="#configurator" 
                            class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-8 py-4 rounded-2xl bg-white/5 hover:bg-white/10 text-white border border-white/15 font-bold text-base transition-all">
                             <span data-i18n="hero_btn_quote">Configure Your System</span>
-                            <span class="text-teal-glow text-sm font-mono">&rarr;</span>
+                            <span class="text-teal-400 text-sm font-mono">&rarr;</span>
                         </a>
                     </div>
 
                     <!-- Animated Metric Counters -->
                     <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-6 max-w-4xl mx-auto reveal">
                         <div class="glass-panel rounded-2xl p-5 text-center">
-                            <div class="font-display font-bold text-3xl sm:text-4xl text-teal-glow mb-1">
+                            <div class="font-display font-extrabold text-3xl sm:text-4xl text-teal-400 mb-1">
                                 <span class="counter" data-target="100">0</span>%
                             </div>
                             <div class="text-xs sm:text-sm font-semibold text-slate-300" data-i18n="stat_1">Custom White-Label Branding</div>
                         </div>
 
                         <div class="glass-panel rounded-2xl p-5 text-center">
-                            <div class="font-display font-bold text-3xl sm:text-4xl text-cyan-glow mb-1">
+                            <div class="font-display font-extrabold text-3xl sm:text-4xl text-teal-400 mb-1">
                                 <span class="counter" data-target="3">0</span>s
                             </div>
                             <div class="text-xs sm:text-sm font-semibold text-slate-300" data-i18n="stat_2">Fast Barcode POS &amp; Receipt Billing</div>
                         </div>
 
                         <div class="glass-panel rounded-2xl p-5 text-center">
-                            <div class="font-display font-bold text-3xl sm:text-4xl text-emerald-400 mb-1">
+                            <div class="font-display font-extrabold text-3xl sm:text-4xl text-emerald-400 mb-1">
                                 <span class="counter" data-target="24">0</span>/7
                             </div>
-                            <div class="text-xs sm:text-sm font-semibold text-slate-300" data-i18n="stat_3">Cloud &amp; Offline Ready Operations</div>
+                            <div class="text-xs sm:text-sm font-semibold text-slate-300" data-i18n="stat_3">Online or Offline Ready Operations</div>
                         </div>
                     </div>
                 </div>
@@ -267,7 +270,7 @@
                 <!-- Section Header -->
                 <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12 reveal">
                     <div>
-                        <span class="text-teal-glow font-mono text-xs sm:text-sm uppercase tracking-widest font-bold" data-i18n="proj_eyebrow">
+                        <span class="text-teal-400 font-mono text-xs sm:text-sm uppercase tracking-widest font-bold" data-i18n="proj_eyebrow">
                             Production Systems
                         </span>
                         <h2 class="font-display font-bold text-3xl sm:text-4xl text-white mt-2" data-i18n="proj_title">
@@ -277,14 +280,14 @@
 
                     <!-- Interactive Category Filter -->
                     <div class="inline-flex p-1.5 rounded-2xl bg-navy-800/90 border border-white/10 self-start">
-                        <button class="filter-btn active px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-teal-glow text-navy-950 transition-all cursor-pointer" data-filter="all" data-i18n="filter_all">
+                        <button class="filter-btn active px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-teal-400 text-navy-950 transition-all cursor-pointer" data-filter="all" data-i18n="filter_all">
                             All Systems (2)
                         </button>
                         <button class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold text-slate-300 hover:text-white transition-all cursor-pointer" data-filter="retail" data-i18n="filter_retail">
                             Retail &amp; POS
                         </button>
                         <button class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold text-slate-300 hover:text-white transition-all cursor-pointer" data-filter="medical" data-i18n="filter_medical">
-                            Medical &amp; Labs
+                            Clinics &amp; Labs
                         </button>
                     </div>
                 </div>
@@ -313,9 +316,9 @@
                                 <!-- Mini Interactive Dashboard Preview Tabs inside Card -->
                                 <div class="bg-navy-950/90 rounded-2xl p-4 border border-white/10">
                                     <div class="flex items-center justify-between gap-2 mb-3 pb-2 border-b border-white/5">
-                                        <span class="text-xs font-bold text-teal-glow">Mobile Shop POS &amp; ERP</span>
+                                        <span class="text-xs font-bold text-teal-400">Mobile Shop POS &amp; ERP</span>
                                         <div class="flex gap-1.5">
-                                            <button type="button" class="mini-tab-btn px-2.5 py-1 rounded-lg text-[11px] font-bold bg-teal-glow/20 text-teal-glow cursor-pointer" data-target="p1-pos">POS</button>
+                                            <button type="button" class="mini-tab-btn px-2.5 py-1 rounded-lg text-[11px] font-bold bg-teal-400/20 text-teal-400 cursor-pointer" data-target="p1-pos">POS</button>
                                             <button type="button" class="mini-tab-btn px-2.5 py-1 rounded-lg text-[11px] font-bold bg-white/5 text-slate-400 hover:text-white cursor-pointer" data-target="p1-repairs">Repairs</button>
                                             <button type="button" class="mini-tab-btn px-2.5 py-1 rounded-lg text-[11px] font-bold bg-white/5 text-slate-400 hover:text-white cursor-pointer" data-target="p1-installments">Installments</button>
                                         </div>
@@ -329,11 +332,11 @@
                                         </div>
                                         <div class="p-2.5 rounded-xl bg-white/5">
                                             <div class="text-[10px] text-slate-400">Barcode Scan</div>
-                                            <div class="font-display font-bold text-sm text-teal-glow mt-0.5">Instant</div>
+                                            <div class="font-display font-bold text-sm text-teal-400 mt-0.5">Instant</div>
                                         </div>
                                         <div class="p-2.5 rounded-xl bg-white/5">
                                             <div class="text-[10px] text-slate-400">Wallets &amp; Top-up</div>
-                                            <div class="font-display font-bold text-sm text-cyan-glow mt-0.5">Synced</div>
+                                            <div class="font-display font-bold text-sm text-sky-400 mt-0.5">Synced</div>
                                         </div>
                                     </div>
 
@@ -363,7 +366,7 @@
                                         </div>
                                         <div class="p-2.5 rounded-xl bg-white/5">
                                             <div class="text-[10px] text-slate-400">Collection Rate</div>
-                                            <div class="font-display font-bold text-sm text-teal-glow mt-0.5">98.4%</div>
+                                            <div class="font-display font-bold text-sm text-teal-400 mt-0.5">98.4%</div>
                                         </div>
                                     </div>
                                 </div>
@@ -376,7 +379,7 @@
                                         <h3 class="font-display font-bold text-xl sm:text-2xl text-white">
                                             Mobile Shop &amp; Repair Management System
                                         </h3>
-                                        <p class="font-arabic text-teal-glow font-bold text-sm mt-1" dir="rtl">
+                                        <p class="font-arabic text-teal-400 font-bold text-sm mt-1" dir="rtl">
                                             سيستم إدارة محلات الموبايلات والصيانة والأقساط
                                         </p>
                                     </div>
@@ -389,19 +392,19 @@
                                 <!-- Key Highlights -->
                                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs sm:text-sm text-slate-200 mb-6">
                                     <div class="flex items-center gap-2">
-                                        <span class="w-1.5 h-1.5 rounded-full bg-teal-glow shrink-0"></span>
+                                        <span class="w-1.5 h-1.5 rounded-full bg-teal-400 shrink-0"></span>
                                         <span data-i18n="p1_f1">Barcode POS &amp; Thermal Receipts</span>
                                     </div>
                                     <div class="flex items-center gap-2">
-                                        <span class="w-1.5 h-1.5 rounded-full bg-teal-glow shrink-0"></span>
+                                        <span class="w-1.5 h-1.5 rounded-full bg-teal-400 shrink-0"></span>
                                         <span data-i18n="p1_f2">Repair Ticket &amp; Spare Parts Tracking</span>
                                     </div>
                                     <div class="flex items-center gap-2">
-                                        <span class="w-1.5 h-1.5 rounded-full bg-teal-glow shrink-0"></span>
+                                        <span class="w-1.5 h-1.5 rounded-full bg-teal-400 shrink-0"></span>
                                         <span data-i18n="p1_f3">Installment &amp; Debt Due Alerts</span>
                                     </div>
                                     <div class="flex items-center gap-2">
-                                        <span class="w-1.5 h-1.5 rounded-full bg-teal-glow shrink-0"></span>
+                                        <span class="w-1.5 h-1.5 rounded-full bg-teal-400 shrink-0"></span>
                                         <span data-i18n="p1_f4">Mobile Wallets &amp; Real-Time Profit</span>
                                     </div>
                                 </div>
@@ -409,7 +412,7 @@
                                 <!-- Tech Stack Badges -->
                                 <div class="flex flex-wrap gap-2">
                                     <span class="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-[11px] font-mono text-slate-300">Python</span>
-                                    <span class="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-[11px] font-mono text-slate-300">FastAPI / Flask</span>
+                                    <span class="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-[11px] font-mono text-slate-300">Flask / FastAPI</span>
                                     <span class="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-[11px] font-mono text-slate-300">SQLite</span>
                                     <span class="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-[11px] font-mono text-slate-300">Thermal POS</span>
                                 </div>
@@ -420,7 +423,7 @@
                         <div class="px-6 sm:px-8 pb-6 sm:pb-8 pt-2 flex flex-col sm:flex-row gap-3">
                             <a href="https://saifeldeen19.pythonanywhere.com" 
                                target="_blank" rel="noopener noreferrer"
-                               class="flex-1 inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-gradient-to-r from-teal-glow to-cyan-glow hover:opacity-95 text-navy-950 font-extrabold text-sm shadow-lg shadow-teal-glow/20 transition-all">
+                               class="flex-1 inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-gradient-to-r from-teal-400 to-teal-500 hover:opacity-95 text-navy-950 font-extrabold text-sm shadow-lg shadow-teal-400/20 transition-all">
                                 <span data-i18n="btn_live_demo">Launch Live Demo</span>
                                 <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
                                     <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/>
@@ -446,9 +449,9 @@
                                         <span class="w-3 h-3 rounded-full bg-rose-500/80"></span>
                                         <span class="w-3 h-3 rounded-full bg-amber-400/80"></span>
                                         <span class="w-3 h-3 rounded-full bg-emerald-400/80"></span>
-                                        <span class="text-[11px] font-mono text-slate-400 ms-2">clinic-demo.cloud</span>
+                                        <span class="text-[11px] font-mono text-slate-400 ms-2">clinic-portal.cloud</span>
                                     </div>
-                                    <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-cyan-glow/15 border border-cyan-glow/30 text-cyan-glow text-xs font-bold">
+                                    <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-sky-400/15 border border-sky-400/30 text-sky-400 text-xs font-bold">
                                         MEDICAL ERP
                                     </span>
                                 </div>
@@ -456,11 +459,11 @@
                                 <!-- Mini Interactive Dashboard Preview Tabs inside Card -->
                                 <div class="bg-navy-950/90 rounded-2xl p-4 border border-white/10">
                                     <div class="flex items-center justify-between gap-2 mb-3 pb-2 border-b border-white/5">
-                                        <span class="text-xs font-bold text-cyan-glow">Clinic &amp; Medical Lab Suite</span>
+                                        <span class="text-xs font-bold text-sky-400">Clinic &amp; Medical Lab Suite</span>
                                         <div class="flex gap-1.5">
-                                            <button type="button" class="mini-tab-btn px-2.5 py-1 rounded-lg text-[11px] font-bold bg-cyan-glow/20 text-cyan-glow cursor-pointer" data-target="p2-bookings">Bookings</button>
+                                            <button type="button" class="mini-tab-btn px-2.5 py-1 rounded-lg text-[11px] font-bold bg-sky-400/20 text-sky-400 cursor-pointer" data-target="p2-bookings">Bookings</button>
                                             <button type="button" class="mini-tab-btn px-2.5 py-1 rounded-lg text-[11px] font-bold bg-white/5 text-slate-400 hover:text-white cursor-pointer" data-target="p2-contracts">Contracts</button>
-                                            <button type="button" class="mini-tab-btn px-2.5 py-1 rounded-lg text-[11px] font-bold bg-white/5 text-slate-400 hover:text-white cursor-pointer" data-target="p2-vault">Vault &amp; HR</button>
+                                            <button type="button" class="mini-tab-btn px-2.5 py-1 rounded-lg text-[11px] font-bold bg-white/5 text-slate-400 hover:text-white cursor-pointer" data-target="p2-vault">Manager Vault</button>
                                         </div>
                                     </div>
 
@@ -472,18 +475,18 @@
                                         </div>
                                         <div class="p-2.5 rounded-xl bg-white/5">
                                             <div class="text-[10px] text-slate-400">Hourly Cap</div>
-                                            <div class="font-display font-bold text-sm text-cyan-glow mt-0.5">Smart Slot</div>
+                                            <div class="font-display font-bold text-sm text-sky-400 mt-0.5">Smart Slot</div>
                                         </div>
                                         <div class="p-2.5 rounded-xl bg-white/5">
                                             <div class="text-[10px] text-slate-400">Lab Results</div>
-                                            <div class="font-display font-bold text-sm text-teal-glow mt-0.5">PDF Linked</div>
+                                            <div class="font-display font-bold text-sm text-teal-400 mt-0.5">PDF Linked</div>
                                         </div>
                                     </div>
 
                                     <div id="p2-contracts" class="mini-tab-content hidden grid-cols-3 gap-2 text-center">
                                         <div class="p-2.5 rounded-xl bg-white/5">
                                             <div class="text-[10px] text-slate-400">Corporate Plans</div>
-                                            <div class="font-display font-bold text-sm text-cyan-glow mt-0.5">18 Companies</div>
+                                            <div class="font-display font-bold text-sm text-sky-400 mt-0.5">18 Companies</div>
                                         </div>
                                         <div class="p-2.5 rounded-xl bg-white/5">
                                             <div class="text-[10px] text-slate-400">Co-Pay Split</div>
@@ -498,15 +501,15 @@
                                     <div id="p2-vault" class="mini-tab-content hidden grid-cols-3 gap-2 text-center">
                                         <div class="p-2.5 rounded-xl bg-white/5">
                                             <div class="text-[10px] text-slate-400">Manager Vault</div>
-                                            <div class="font-display font-bold text-sm text-amber-400 mt-0.5">Encrypted</div>
+                                            <div class="font-display font-bold text-sm text-amber-400 mt-0.5">Password Lock</div>
                                         </div>
                                         <div class="p-2.5 rounded-xl bg-white/5">
                                             <div class="text-[10px] text-slate-400">Staff Payroll</div>
-                                            <div class="font-display font-bold text-sm text-white mt-0.5">Automated</div>
+                                            <div class="font-display font-bold text-sm text-white mt-0.5">Deductions</div>
                                         </div>
                                         <div class="p-2.5 rounded-xl bg-white/5">
                                             <div class="text-[10px] text-slate-400">Cloud Sync</div>
-                                            <div class="font-display font-bold text-sm text-teal-glow mt-0.5">Supabase</div>
+                                            <div class="font-display font-bold text-sm text-teal-400 mt-0.5">Real-Time</div>
                                         </div>
                                     </div>
                                 </div>
@@ -519,33 +522,33 @@
                                         <h3 class="font-display font-bold text-xl sm:text-2xl text-white">
                                             Clinic &amp; Medical Lab Management System
                                         </h3>
-                                        <p class="font-arabic text-cyan-glow font-bold text-sm mt-1" dir="rtl">
+                                        <p class="font-arabic text-sky-400 font-bold text-sm mt-1" dir="rtl">
                                             سيستم إدارة العيادات والمراكز الطبية والمعامل
                                         </p>
                                     </div>
                                 </div>
 
                                 <p class="text-slate-300 text-sm leading-relaxed mb-6" data-i18n="p2_desc">
-                                    End-to-end healthcare ERP covering patient scheduling with hourly slot limits, corporate insurance billing, lab &amp; imaging archives, medical inventory, payroll, and an encrypted manager vault.
+                                    End-to-end healthcare ERP covering patient appointment slots, corporate contract billing, medical inventory, payroll deductions, and a password-protected manager vault.
                                 </p>
 
                                 <!-- Key Highlights -->
                                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs sm:text-sm text-slate-200 mb-6">
                                     <div class="flex items-center gap-2">
-                                        <span class="w-1.5 h-1.5 rounded-full bg-cyan-glow shrink-0"></span>
-                                        <span data-i18n="p2_f1">Patient Appointment &amp; Intake Queue</span>
+                                        <span class="w-1.5 h-1.5 rounded-full bg-sky-400 shrink-0"></span>
+                                        <span data-i18n="p2_f1">Patient Appointment Slots &amp; Queue</span>
                                     </div>
                                     <div class="flex items-center gap-2">
-                                        <span class="w-1.5 h-1.5 rounded-full bg-cyan-glow shrink-0"></span>
+                                        <span class="w-1.5 h-1.5 rounded-full bg-sky-400 shrink-0"></span>
                                         <span data-i18n="p2_f2">Corporate Contract &amp; Claims Billing</span>
                                     </div>
                                     <div class="flex items-center gap-2">
-                                        <span class="w-1.5 h-1.5 rounded-full bg-cyan-glow shrink-0"></span>
-                                        <span data-i18n="p2_f3">Lab &amp; Medical Imaging Management</span>
+                                        <span class="w-1.5 h-1.5 rounded-full bg-sky-400 shrink-0"></span>
+                                        <span data-i18n="p2_f3">Medical Inventory &amp; Lab Archives</span>
                                     </div>
                                     <div class="flex items-center gap-2">
-                                        <span class="w-1.5 h-1.5 rounded-full bg-cyan-glow shrink-0"></span>
-                                        <span data-i18n="p2_f4">Inventory, Payroll &amp; Encrypted Vault</span>
+                                        <span class="w-1.5 h-1.5 rounded-full bg-sky-400 shrink-0"></span>
+                                        <span data-i18n="p2_f4">Payroll Deductions &amp; Manager Vault</span>
                                     </div>
                                 </div>
 
@@ -563,7 +566,7 @@
                         <div class="px-6 sm:px-8 pb-6 sm:pb-8 pt-2 flex flex-col sm:flex-row gap-3">
                             <a href="https://wa.me/201204558573?text=Hello%20Saif%2C%20I%20would%20like%20to%20request%20a%20live%20demo%20of%20the%20Clinic%20%26%20Medical%20Lab%20Management%20System." 
                                target="_blank" rel="noopener noreferrer"
-                               class="flex-1 inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-cyan-glow/15 hover:bg-cyan-glow text-cyan-glow hover:text-navy-950 border border-cyan-glow/40 font-extrabold text-sm transition-all">
+                               class="flex-1 inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-sky-400/15 hover:bg-sky-400 text-sky-400 hover:text-navy-950 border border-sky-400/40 font-extrabold text-sm transition-all">
                                 <span data-i18n="btn_req_demo">Request Live Demo</span>
                                 <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
                             </a>
@@ -585,11 +588,11 @@
         <section id="capabilities" class="py-20 px-4 sm:px-6 lg:px-8 bg-navy-800/35 border-t border-white/5">
             <div class="max-w-7xl mx-auto">
                 <div class="text-center max-w-2xl mx-auto mb-14 reveal">
-                    <span class="text-teal-glow font-mono text-xs sm:text-sm uppercase tracking-widest font-bold" data-i18n="cap_eyebrow">
+                    <span class="text-teal-400 font-mono text-xs sm:text-sm uppercase tracking-widest font-bold" data-i18n="cap_eyebrow">
                         Built For Growth
                     </span>
                     <h2 class="font-display font-bold text-3xl sm:text-4xl text-white mt-2 mb-3" data-i18n="cap_title">
-                        Why Choose a Custom System?
+                        Why Custom Systems?
                     </h2>
                     <p class="text-slate-400 text-sm sm:text-base" data-i18n="cap_subtitle">
                         Off-the-shelf software forces you to adapt to its limits. I build systems tailored around your exact daily workflow.
@@ -599,7 +602,7 @@
                 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
                     <!-- Card 1 -->
                     <div class="glass-panel rounded-2xl p-6 reveal">
-                        <div class="w-12 h-12 rounded-xl bg-teal-glow/15 text-teal-glow flex items-center justify-center mb-5">
+                        <div class="w-12 h-12 rounded-xl bg-teal-400/15 text-teal-400 flex items-center justify-center mb-5">
                             <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5h12M9 3v2m1.048 9.5A18.022 18.022 0 016.412 9m6.088 9h7M11 21l5-10 5 10M12.751 5C11.783 10.77 8.07 15.61 3 18.129"/></svg>
                         </div>
                         <h3 class="font-display font-bold text-lg text-white mb-2" data-i18n="c1_title">Arabic &amp; English UI</h3>
@@ -610,10 +613,10 @@
 
                     <!-- Card 2 -->
                     <div class="glass-panel rounded-2xl p-6 reveal">
-                        <div class="w-12 h-12 rounded-xl bg-cyan-glow/15 text-cyan-glow flex items-center justify-center mb-5">
+                        <div class="w-12 h-12 rounded-xl bg-sky-400/15 text-sky-400 flex items-center justify-center mb-5">
                             <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z"/></svg>
                         </div>
-                        <h3 class="font-display font-bold text-lg text-white mb-2" data-i18n="c2_title">Cloud or Local Offline</h3>
+                        <h3 class="font-display font-bold text-lg text-white mb-2" data-i18n="c2_title">Online / Offline Flexibility</h3>
                         <p class="text-slate-400 text-sm leading-relaxed" data-i18n="c2_desc">
                             Monitor branches remotely from your phone via cloud sync, or run locally on your shop PC with zero internet dependency.
                         </p>
@@ -624,7 +627,7 @@
                         <div class="w-12 h-12 rounded-xl bg-indigo-500/15 text-indigo-400 flex items-center justify-center mb-5">
                             <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01"/></svg>
                         </div>
-                        <h3 class="font-display font-bold text-lg text-white mb-2" data-i18n="c3_title">Your Brand Identity</h3>
+                        <h3 class="font-display font-bold text-lg text-white mb-2" data-i18n="c3_title">100% White-Label Branding</h3>
                         <p class="text-slate-400 text-sm leading-relaxed" data-i18n="c3_desc">
                             Delivered with your store or clinic name, custom logo, colors, and branded thermal/A4 invoice headers.
                         </p>
@@ -635,7 +638,7 @@
                         <div class="w-12 h-12 rounded-xl bg-emerald-500/15 text-emerald-400 flex items-center justify-center mb-5">
                             <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
                         </div>
-                        <h3 class="font-display font-bold text-lg text-white mb-2" data-i18n="c4_title">Role Permissions &amp; Support</h3>
+                        <h3 class="font-display font-bold text-lg text-white mb-2" data-i18n="c4_title">Direct Technical Support</h3>
                         <p class="text-slate-400 text-sm leading-relaxed" data-i18n="c4_desc">
                             Granular cashier vs. manager permissions, encrypted vaults, automated backups, and direct developer support.
                         </p>
@@ -647,11 +650,11 @@
         <!-- ==================== 5. INTERACTIVE QUOTE / DEMO CONFIGURATOR ==================== -->
         <section id="configurator" class="py-20 px-4 sm:px-6 lg:px-8 border-t border-white/5">
             <div class="max-w-4xl mx-auto reveal">
-                <div class="glass-panel rounded-3xl p-6 sm:p-12 border border-teal-glow/25 relative overflow-hidden">
-                    <div class="absolute -top-28 -right-28 w-72 h-72 bg-teal-glow/15 rounded-full blur-3xl pointer-events-none"></div>
+                <div class="glass-panel rounded-3xl p-6 sm:p-12 border border-teal-400/25 relative overflow-hidden">
+                    <div class="absolute -top-28 -right-28 w-72 h-72 bg-teal-400/15 rounded-full blur-3xl pointer-events-none"></div>
 
                     <div class="text-center max-w-xl mx-auto mb-10">
-                        <span class="text-teal-glow font-mono text-xs uppercase tracking-widest font-bold" data-i18n="cfg_eyebrow">
+                        <span class="text-teal-400 font-mono text-xs uppercase tracking-widest font-bold" data-i18n="cfg_eyebrow">
                             Interactive Configurator
                         </span>
                         <h2 class="font-display font-bold text-2xl sm:text-4xl text-white mt-2 mb-3" data-i18n="cfg_title">
@@ -669,19 +672,19 @@
                                 1. Choose Your Business Type
                             </label>
                             <div class="grid grid-cols-1 sm:grid-cols-3 gap-3" id="biz-type-group">
-                                <button type="button" class="biz-choice active p-4 rounded-2xl bg-teal-glow/15 border-2 border-teal-glow text-left transition-all cursor-pointer" data-biz="Mobile Shop & Repair Center">
-                                    <div class="font-bold text-white text-sm" data-i18n="biz_mobile">Mobile Shop &amp; Repair</div>
-                                    <div class="text-xs text-teal-glow mt-1" data-i18n="biz_mobile_sub">Retail, Maintenance &amp; Wallets</div>
+                                <button type="button" class="biz-choice active p-4 rounded-2xl bg-teal-400/15 border-2 border-teal-400 text-left transition-all cursor-pointer" data-biz="Mobile Shop & Repair Center">
+                                    <div class="font-bold text-white text-sm" data-i18n="biz_mobile">Mobile Shop</div>
+                                    <div class="text-xs text-teal-400 mt-1" data-i18n="biz_mobile_sub">Retail, Maintenance &amp; Wallets</div>
                                 </button>
 
                                 <button type="button" class="biz-choice p-4 rounded-2xl bg-white/5 border-2 border-white/10 hover:border-white/25 text-left transition-all cursor-pointer" data-biz="Medical Clinic, Center or Lab">
-                                    <div class="font-bold text-white text-sm" data-i18n="biz_medical">Clinic &amp; Medical Lab</div>
+                                    <div class="font-bold text-white text-sm" data-i18n="biz_medical">Clinic / Lab</div>
                                     <div class="text-xs text-slate-400 mt-1" data-i18n="biz_medical_sub">Bookings, Contracts &amp; Vault</div>
                                 </button>
 
-                                <button type="button" class="biz-choice p-4 rounded-2xl bg-white/5 border-2 border-white/10 hover:border-white/25 text-left transition-all cursor-pointer" data-biz="Custom Retail / Commercial System">
-                                    <div class="font-bold text-white text-sm" data-i18n="biz_custom">Retail &amp; Custom ERP</div>
-                                    <div class="text-xs text-slate-400 mt-1" data-i18n="biz_custom_sub">Tailored to Any Business</div>
+                                <button type="button" class="biz-choice p-4 rounded-2xl bg-white/5 border-2 border-white/10 hover:border-white/25 text-left transition-all cursor-pointer" data-biz="Other Custom Business System">
+                                    <div class="font-bold text-white text-sm" data-i18n="biz_custom">Other Business</div>
+                                    <div class="text-xs text-slate-400 mt-1" data-i18n="biz_custom_sub">Tailored to Any Workflow</div>
                                 </button>
                             </div>
                         </div>
@@ -692,10 +695,10 @@
                                 2. Select Required Modules
                             </label>
                             <div class="flex flex-wrap gap-2.5" id="modules-group">
-                                <button type="button" class="mod-chip active px-4 py-2.5 rounded-xl bg-teal-glow text-navy-950 font-bold text-xs sm:text-sm transition-all cursor-pointer" data-mod="POS & Barcode Billing" data-i18n="m_pos">
+                                <button type="button" class="mod-chip active px-4 py-2.5 rounded-xl bg-teal-400 text-navy-950 font-bold text-xs sm:text-sm transition-all cursor-pointer" data-mod="POS & Barcode Billing" data-i18n="m_pos">
                                     ✓ POS &amp; Barcode Billing
                                 </button>
-                                <button type="button" class="mod-chip active px-4 py-2.5 rounded-xl bg-teal-glow text-navy-950 font-bold text-xs sm:text-sm transition-all cursor-pointer" data-mod="Inventory & Stock Control" data-i18n="m_inv">
+                                <button type="button" class="mod-chip active px-4 py-2.5 rounded-xl bg-teal-400 text-navy-950 font-bold text-xs sm:text-sm transition-all cursor-pointer" data-mod="Inventory & Stock Control" data-i18n="m_inv">
                                     ✓ Inventory &amp; Stock Control
                                 </button>
                                 <button type="button" class="mod-chip px-4 py-2.5 rounded-xl bg-white/5 border border-white/15 text-slate-300 hover:text-white font-semibold text-xs sm:text-sm transition-all cursor-pointer" data-mod="Installments & Debt Alerts" data-i18n="m_inst">
@@ -723,7 +726,7 @@
 
                         <!-- Send to WhatsApp Button -->
                         <button type="button" id="send-quote-btn"
-                                class="w-full py-4 px-6 rounded-2xl bg-gradient-to-r from-teal-glow to-cyan-glow hover:opacity-95 text-navy-950 font-extrabold text-base shadow-xl shadow-teal-glow/20 flex items-center justify-center gap-3 transition-all transform hover:-translate-y-0.5 cursor-pointer">
+                                class="w-full py-4 px-6 rounded-2xl bg-gradient-to-r from-teal-400 to-teal-500 hover:opacity-95 text-navy-950 font-extrabold text-base shadow-xl shadow-teal-400/20 flex items-center justify-center gap-3 transition-all transform hover:-translate-y-0.5 cursor-pointer">
                             <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
                             <span data-i18n="cfg_send_btn">Send Quote Request on WhatsApp (01204558573)</span>
                         </button>
@@ -732,11 +735,19 @@
                     <!-- Social Links & Direct Copy -->
                     <div class="mt-10 pt-8 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4">
                         <span class="text-xs text-slate-400 font-semibold" data-i18n="social_follow">
-                            Watch system demos &amp; walkthroughs on:
+                            Connect directly or watch system demos on:
                         </span>
 
                         <div class="flex flex-wrap items-center justify-center gap-3">
-                            <!-- TIKTOK LINK: Replace https://www.tiktok.com with your exact TikTok profile URL (e.g., https://www.tiktok.com/@yourhandle) -->
+                            <!-- WhatsApp Direct -->
+                            <a href="https://wa.me/201204558573" 
+                               target="_blank" rel="noopener noreferrer"
+                               class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-teal-400/10 hover:bg-teal-400/20 border border-teal-400/30 text-teal-400 text-xs sm:text-sm font-bold transition-all">
+                                <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+                                <span>WhatsApp</span>
+                            </a>
+
+                            <!-- TikTok Link -->
                             <a href="https://www.tiktok.com" 
                                target="_blank" rel="noopener noreferrer"
                                class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-white text-xs sm:text-sm font-bold transition-all">
@@ -747,7 +758,7 @@
                             <!-- Copy Direct Phone Number -->
                             <button type="button" id="copy-phone-btn"
                                     class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-slate-200 hover:text-white text-xs sm:text-sm font-bold transition-all cursor-pointer">
-                                <svg class="w-4 h-4 text-teal-glow" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
+                                <svg class="w-4 h-4 text-teal-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
                                 <span dir="ltr">01204558573</span>
                             </button>
                         </div>
@@ -761,21 +772,21 @@
     <footer class="py-8 px-4 border-t border-white/5 text-slate-500 text-xs sm:text-sm">
         <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
             <p class="font-display font-semibold text-slate-400" dir="ltr">© 2026 Saif Eldeen Sameh. All Rights Reserved.</p>
-            <p data-i18n="footer_tag">Full-Stack Business Systems &amp; Custom Web Applications</p>
+            <p data-i18n="footer_tag">Web Developer — Custom Business Systems &amp; Web Applications</p>
         </div>
     </footer>
 
     <!-- ==================== PROJECT DETAILS MODAL ==================== -->
     <div id="project-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-navy-950/80 backdrop-blur-md">
-        <div class="glass-panel rounded-3xl max-w-2xl w-full p-6 sm:p-8 border border-teal-glow/30 relative shadow-2xl transform transition-all">
+        <div class="glass-panel rounded-3xl max-w-2xl w-full p-6 sm:p-8 border border-teal-400/30 relative shadow-2xl transform transition-all">
             <button type="button" id="close-modal-btn" aria-label="Close"
                     class="absolute top-5 right-5 w-9 h-9 rounded-xl bg-white/5 hover:bg-white/15 text-slate-300 hover:text-white flex items-center justify-center transition-colors cursor-pointer">
                 <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
             </button>
 
-            <div id="modal-badge" class="inline-block px-3 py-1 rounded-full bg-teal-glow/15 text-teal-glow text-xs font-bold mb-3"></div>
+            <div id="modal-badge" class="inline-block px-3 py-1 rounded-full bg-teal-400/15 text-teal-400 text-xs font-bold mb-3"></div>
             <h3 id="modal-title" class="font-display font-bold text-2xl text-white mb-1"></h3>
-            <p id="modal-ar-title" class="font-arabic text-teal-glow font-bold text-sm mb-4" dir="rtl"></p>
+            <p id="modal-ar-title" class="font-arabic text-teal-400 font-bold text-sm mb-4" dir="rtl"></p>
             <p id="modal-desc" class="text-slate-300 text-sm leading-relaxed mb-6"></p>
 
             <h4 class="text-xs font-mono uppercase tracking-wider text-slate-400 mb-3">Core System Modules:</h4>
@@ -783,7 +794,7 @@
 
             <div class="flex flex-col sm:flex-row gap-3">
                 <a id="modal-primary-cta" href="#" target="_blank" rel="noopener noreferrer"
-                   class="flex-1 py-3.5 px-5 rounded-xl bg-gradient-to-r from-teal-glow to-cyan-glow text-navy-950 font-extrabold text-sm text-center shadow-lg shadow-teal-glow/20">
+                   class="flex-1 py-3.5 px-5 rounded-xl bg-gradient-to-r from-teal-400 to-teal-500 text-navy-950 font-extrabold text-sm text-center shadow-lg shadow-teal-400/20">
                 </a>
                 <button type="button" id="modal-close-secondary"
                         class="py-3.5 px-5 rounded-xl bg-white/5 hover:bg-white/10 border border-white/15 text-white font-bold text-sm cursor-pointer">
@@ -794,7 +805,7 @@
     </div>
 
     <!-- Notification Toast -->
-    <div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 bg-teal-glow text-navy-950 font-extrabold px-5 py-3 rounded-xl shadow-2xl opacity-0 pointer-events-none transition-opacity duration-300 z-50 text-xs sm:text-sm">
+    <div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 bg-teal-400 text-navy-950 font-extrabold px-5 py-3 rounded-xl shadow-2xl opacity-0 pointer-events-none transition-opacity duration-300 z-50 text-xs sm:text-sm">
         WhatsApp number copied: 01204558573
     </div>
 
@@ -807,12 +818,11 @@
                 document.documentElement.style.setProperty('--mouse-y', `${e.clientY}px`);
             });
 
-            // 2. Dynamic Typing Effect for Hero Role
+            // 2. Dynamic Typing Effect for Hero Specialties
             const roles = [
-                'Custom Business Systems',
-                'POS & Retail ERP Platforms',
-                'Clinic & Lab Management Apps',
-                'Workflow & Billing Automation'
+                'POS & Retail ERP Systems',
+                'Clinic & Lab Management Platforms',
+                'Custom Business Web Apps'
             ];
             const dynamicRoleEl = document.getElementById('dynamic-role');
             let roleIndex = 0;
@@ -873,7 +883,7 @@
                 draw() {
                     ctx.beginPath();
                     ctx.arc(this.x, this.y, this.radius, 0, Math.PI * 2);
-                    ctx.fillStyle = 'rgba(0, 229, 195, 0.45)';
+                    ctx.fillStyle = 'rgba(45, 212, 191, 0.45)';
                     ctx.fill();
                 }
             }
@@ -894,7 +904,7 @@
                         const dist = Math.sqrt(dx * dx + dy * dy);
                         if (dist < 130) {
                             ctx.beginPath();
-                            ctx.strokeStyle = `rgba(14, 165, 233, ${0.14 * (1 - dist / 130)})`;
+                            ctx.strokeStyle = `rgba(20, 184, 166, ${0.15 * (1 - dist / 130)})`;
                             ctx.lineWidth = 0.8;
                             ctx.moveTo(particles[i].x, particles[i].y);
                             ctx.lineTo(particles[j].x, particles[j].y);
@@ -964,16 +974,16 @@
                     const targetId = btn.getAttribute('data-target');
 
                     cardContainer.querySelectorAll('.mini-tab-btn').forEach(b => {
-                        b.classList.remove('bg-teal-glow/20', 'text-teal-glow', 'bg-cyan-glow/20', 'text-cyan-glow');
+                        b.classList.remove('bg-teal-400/20', 'text-teal-400', 'bg-sky-400/20', 'text-sky-400');
                         b.classList.add('bg-white/5', 'text-slate-400');
                     });
 
                     if (targetId.startsWith('p1')) {
                         btn.classList.remove('bg-white/5', 'text-slate-400');
-                        btn.classList.add('bg-teal-glow/20', 'text-teal-glow');
+                        btn.classList.add('bg-teal-400/20', 'text-teal-400');
                     } else {
                         btn.classList.remove('bg-white/5', 'text-slate-400');
-                        btn.classList.add('bg-cyan-glow/20', 'text-cyan-glow');
+                        btn.classList.add('bg-sky-400/20', 'text-sky-400');
                     }
 
                     cardContainer.querySelectorAll('.mini-tab-content').forEach(panel => {
@@ -996,10 +1006,10 @@
             filterBtns.forEach(btn => {
                 btn.addEventListener('click', () => {
                     filterBtns.forEach(b => {
-                        b.classList.remove('bg-teal-glow', 'text-navy-950');
+                        b.classList.remove('bg-teal-400', 'text-navy-950');
                         b.classList.add('text-slate-300');
                     });
-                    btn.classList.add('bg-teal-glow', 'text-navy-950');
+                    btn.classList.add('bg-teal-400', 'text-navy-950');
                     btn.classList.remove('text-slate-300');
 
                     const filter = btn.getAttribute('data-filter');
@@ -1069,7 +1079,7 @@
                     data.modules.forEach(mod => {
                         const li = document.createElement('li');
                         li.className = 'flex items-start gap-2.5';
-                        li.innerHTML = `<span class="text-teal-glow font-bold mt-0.5">✓</span><span>${mod}</span>`;
+                        li.innerHTML = `<span class="text-teal-400 font-bold mt-0.5">✓</span><span>${mod}</span>`;
                         modulesList.appendChild(li);
                     });
 
@@ -1105,11 +1115,11 @@
             document.querySelectorAll('.biz-choice').forEach(btn => {
                 btn.addEventListener('click', () => {
                     document.querySelectorAll('.biz-choice').forEach(b => {
-                        b.classList.remove('bg-teal-glow/15', 'border-teal-glow');
+                        b.classList.remove('bg-teal-400/15', 'border-teal-400');
                         b.classList.add('bg-white/5', 'border-white/10');
                     });
                     btn.classList.remove('bg-white/5', 'border-white/10');
-                    btn.classList.add('bg-teal-glow/15', 'border-teal-glow');
+                    btn.classList.add('bg-teal-400/15', 'border-teal-400');
                     selectedBiz = btn.getAttribute('data-biz');
                     updateQuotePreview();
                 });
@@ -1120,12 +1130,12 @@
                     const mod = chip.getAttribute('data-mod');
                     if (selectedModules.has(mod)) {
                         selectedModules.delete(mod);
-                        chip.classList.remove('bg-teal-glow', 'text-navy-950', 'font-bold');
+                        chip.classList.remove('bg-teal-400', 'text-navy-950', 'font-bold');
                         chip.classList.add('bg-white/5', 'border', 'border-white/15', 'text-slate-300', 'font-semibold');
                         chip.textContent = chip.textContent.replace('✓', '+');
                     } else {
                         selectedModules.add(mod);
-                        chip.classList.add('bg-teal-glow', 'text-navy-950', 'font-bold');
+                        chip.classList.add('bg-teal-400', 'text-navy-950', 'font-bold');
                         chip.classList.remove('bg-white/5', 'border', 'border-white/15', 'text-slate-300', 'font-semibold');
                         chip.textContent = chip.textContent.replace('+', '✓');
                     }
@@ -1158,7 +1168,7 @@
             const translations = {
                 en: {
                     nav_projects: 'Live Systems',
-                    nav_why: 'Why Custom ERP',
+                    nav_why: 'Why Custom Systems?',
                     nav_quote: 'Build Your Quote',
                     nav_cta: 'WhatsApp',
                     hero_subtitle: 'I engineer fast, intuitive, and fully tailored management platforms that replace paper chaos with automated POS billing, inventory control, installment alerts, and real-time profit analytics.',
@@ -1166,12 +1176,12 @@
                     hero_btn_quote: 'Configure Your System',
                     stat_1: 'Custom White-Label Branding',
                     stat_2: 'Fast Barcode POS & Receipt Billing',
-                    stat_3: 'Cloud & Offline Ready Operations',
+                    stat_3: 'Online or Offline Ready Operations',
                     proj_eyebrow: 'Production Systems',
                     proj_title: 'Featured Business Platforms',
                     filter_all: 'All Systems (2)',
                     filter_retail: 'Retail & POS',
-                    filter_medical: 'Medical & Labs',
+                    filter_medical: 'Clinics & Labs',
                     p1_desc: 'Complete retail & service center management solution featuring instant barcode POS, thermal receipt printing, repair ticket tracking, installment debt alerts, and e-wallet accounting.',
                     p1_f1: 'Barcode POS & Thermal Receipts',
                     p1_f2: 'Repair Ticket & Spare Parts Tracking',
@@ -1179,38 +1189,38 @@
                     p1_f4: 'Mobile Wallets & Real-Time Profit',
                     btn_live_demo: 'Launch Live Demo',
                     btn_inspect: 'View Modules',
-                    p2_desc: 'End-to-end healthcare ERP covering patient scheduling with hourly slot limits, corporate insurance billing, lab & imaging archives, medical inventory, payroll, and an encrypted manager vault.',
-                    p2_f1: 'Patient Appointment & Intake Queue',
+                    p2_desc: 'End-to-end healthcare ERP covering patient appointment slots, corporate contract billing, medical inventory, payroll deductions, and a password-protected manager vault.',
+                    p2_f1: 'Patient Appointment Slots & Queue',
                     p2_f2: 'Corporate Contract & Claims Billing',
-                    p2_f3: 'Lab & Medical Imaging Management',
-                    p2_f4: 'Inventory, Payroll & Encrypted Vault',
+                    p2_f3: 'Medical Inventory & Lab Archives',
+                    p2_f4: 'Payroll Deductions & Manager Vault',
                     btn_req_demo: 'Request Live Demo',
                     cap_eyebrow: 'Built For Growth',
-                    cap_title: 'Why Choose a Custom System?',
+                    cap_title: 'Why Custom Systems?',
                     cap_subtitle: 'Off-the-shelf software forces you to adapt to its limits. I build systems tailored around your exact daily workflow.',
                     c1_title: 'Arabic & English UI',
                     c1_desc: 'Clean, intuitive interfaces designed so your staff can master billing and inventory in under 10 minutes.',
-                    c2_title: 'Cloud or Local Offline',
+                    c2_title: 'Online / Offline Flexibility',
                     c2_desc: 'Monitor branches remotely from your phone via cloud sync, or run locally on your shop PC with zero internet dependency.',
-                    c3_title: 'Your Brand Identity',
+                    c3_title: '100% White-Label Branding',
                     c3_desc: 'Delivered with your store or clinic name, custom logo, colors, and branded thermal/A4 invoice headers.',
-                    c4_title: 'Role Permissions & Support',
+                    c4_title: 'Direct Technical Support',
                     c4_desc: 'Granular cashier vs. manager permissions, encrypted vaults, automated backups, and direct developer support.',
                     cfg_eyebrow: 'Interactive Configurator',
                     cfg_title: 'Build Your System Quote',
                     cfg_subtitle: 'Select your business sector and the modules you need to generate an instant WhatsApp inquiry.',
                     cfg_step1: '1. Choose Your Business Type',
-                    biz_mobile: 'Mobile Shop & Repair',
+                    biz_mobile: 'Mobile Shop',
                     biz_mobile_sub: 'Retail, Maintenance & Wallets',
-                    biz_medical: 'Clinic & Medical Lab',
+                    biz_medical: 'Clinic / Lab',
                     biz_medical_sub: 'Bookings, Contracts & Vault',
-                    biz_custom: 'Retail & Custom ERP',
-                    biz_custom_sub: 'Tailored to Any Business',
+                    biz_custom: 'Other Business',
+                    biz_custom_sub: 'Tailored to Any Workflow',
                     cfg_step2: '2. Select Required Modules',
                     cfg_preview_lbl: 'Generated WhatsApp Message Preview:',
                     cfg_send_btn: 'Send Quote Request on WhatsApp (01204558573)',
-                    social_follow: 'Watch system demos & walkthroughs on:',
-                    footer_tag: 'Full-Stack Business Systems & Custom Web Applications'
+                    social_follow: 'Connect directly or watch system demos on:',
+                    footer_tag: 'Web Developer — Custom Business Systems & Web Applications'
                 },
                 ar: {
                     nav_projects: 'الأنظمة الحية',
@@ -1235,11 +1245,11 @@
                     p1_f4: 'حسابات المحافظ والشحن والأرباح',
                     btn_live_demo: 'جرّب النسخة الحية الآن',
                     btn_inspect: 'تفاصيل المميزات',
-                    p2_desc: 'منظومة إدارية ومالية شاملة للعيادات والمراكز الطبية والمعامل: حجز المواعيد بحد أقصى للساعة، حسابات التعاقدات والشركات، نتائج التحاليل، المخزون، الرواتب، وخزنة المدير.',
+                    p2_desc: 'منظومة إدارية ومالية شاملة للعيادات والمراكز الطبية والمعامل: حجز المواعيد بحد أقصى للساعة، حسابات التعاقدات والشركات، المخزون، خصومات الرواتب، وخزنة المدير برقم سري.',
                     p2_f1: 'حجز المواعيد وتنظيم الاستقبال',
                     p2_f2: 'حسابات التعاقدات والشركات الطبية',
-                    p2_f3: 'إدارة المعامل ونتائج التحاليل والأشعة',
-                    p2_f4: 'المخزون والرواتب وخزنة المدير المشفرة',
+                    p2_f3: 'المخزون الطبي وأرشيف التحاليل',
+                    p2_f4: 'الرواتب والخصومات وخزنة المدير',
                     btn_req_demo: 'اطلب معاينة حية واتساب',
                     cap_eyebrow: 'مصمم لنمو أعمالك',
                     cap_title: 'ليه تعتمد على سيستم مخصص؟',
@@ -1250,23 +1260,23 @@
                     c2_desc: 'تابع فروعك من موبايلك وأنت في أي مكان بالمزامنة السحابية، أو شغله محلياً على جهاز المكان بدون إنترنت.',
                     c3_title: 'هوية مشروعك الخاصة',
                     c3_desc: 'بيتم تسليم السيستم باسم وشعار وألوان محلك أو عيادتك وعلى ترويسة الفواتير المطبوعة.',
-                    c4_title: 'صلاحيات ودعم فني مباشر',
-                    c4_desc: 'تحديد صلاحيات الكاشير والمدير، خزنة مشفرة، نسخ احتياطي، ودعم فني وتطوير مستمر.',
+                    c4_title: 'دعم فني وصلاحيات كاملة',
+                    c4_desc: 'تحديد صلاحيات الكاشير والمدير، خزنة مشفرة، نسخ احتياطي، ودعم فني وتطوير مباشر.',
                     cfg_eyebrow: 'أداة تجهيز الطلب',
                     cfg_title: 'كوّن نظامك واطلب عرض سعر',
                     cfg_subtitle: 'اختار مجال نشاطك والوحدات اللي محتاجها وهنجهزلك رسالة واتساب فورية.',
                     cfg_step1: '1. اختار نوع نشاطك التجاري',
-                    biz_mobile: 'محل موبايلات وصيانة',
+                    biz_mobile: 'محل موبايلات',
                     biz_mobile_sub: 'مبيعات، صيانة، أقساط ومحافظ',
-                    biz_medical: 'عيادة أو مركز طبي ومعمل',
+                    biz_medical: 'عيادة / معمل',
                     biz_medical_sub: 'حجوزات، تعاقدات، وخزنة',
-                    biz_custom: 'محل تجاري أو نظام مخصص',
-                    biz_custom_sub: 'متفصل لأي نشاط تجاري',
+                    biz_custom: 'نشاط تجاري آخر',
+                    biz_custom_sub: 'متفصل لأي مجال عمل',
                     cfg_step2: '2. اختار المميزات المطلوبة',
                     cfg_preview_lbl: 'معاينة رسالة الواتساب الجاهزة:',
                     cfg_send_btn: 'ابعت الطلب على واتساب الآن (01204558573)',
-                    social_follow: 'شوف فيديوهات وشروحات الأنظمة على:',
-                    footer_tag: 'تطوير أنظمة إدارة الأعمال وتطبيقات الويب المخصصة'
+                    social_follow: 'تواصل مباشرة أو شوف فيديوهات الأنظمة على:',
+                    footer_tag: 'Web Developer — تطوير أنظمة إدارة الأعمال وتطبيقات الويب المخصصة'
                 }
             };
 
